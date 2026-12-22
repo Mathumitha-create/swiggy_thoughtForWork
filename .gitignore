@@ -1,0 +1,45 @@
+node_modules
+.next
+.venv
+.env
+*.db
+__pycache__
+*.tsbuildinfo
+
+# Local settings and credentials
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.credentials.json
+service-account*.json
+service_role*.json
+.npmrc
+.netrc
+.vercel/
+.supabase/
+supabase/.temp/
+
+# Local database files and journals
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Build output, test artifacts and editor settings
+*.py[cod]
+.pytest_cache/
+*.log
+coverage/
+playwright-report/
+test-results/
+out/
+dist/
+.vscode/
+.idea/
+.DS_Store
